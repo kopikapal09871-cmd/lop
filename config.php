@@ -18,13 +18,13 @@ $gs_config = array (
 
     "sitethemes"      => "g-stream",
 
-    "offer_link1"     => "https://www.profitablegatecpm.com/rsn6y4aix2?key=0e7c01a6eb64ec018a81b3088f5f6377",
+    "offer_link1"     => "https://uplcm.com/4/12204518",
 
-    "offer_link2"     => "https://www.profitablegatecpm.com/rsn6y4aix2?key=0e7c01a6eb64ec018a81b3088f5f6377",
+    "offer_link2"     => "",
 
     // "sport_offer"     => "",        // Jika Belum Di Include Plugin Sport nya gak bisa di gunakan
 
-    "histatsID"       => "4846089",
+    "histatsID"       => "4990264",
 
     //================================================================================================
 
